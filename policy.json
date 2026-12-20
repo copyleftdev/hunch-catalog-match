@@ -1,0 +1,17 @@
+[
+  [
+    [
+      "result",
+      "ge",
+      0.1,
+      "review"
+    ],
+    [
+      "noul",
+      "lt",
+      0.95,
+      "review"
+    ]
+  ],
+  "keep"
+]

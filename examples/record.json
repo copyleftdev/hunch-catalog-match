@@ -1,0 +1,43 @@
+{
+  "request": {
+    "model": "fixture-1",
+    "inputs": {
+      "listing": "text",
+      "candidate": "text"
+    },
+    "evidence": {
+      "listing": "Aster Field Flask FF7, 750 mL, moss, single",
+      "candidate": "Aster FF7 Field Flask Moss Green 0.75 L, 1 unit"
+    },
+    "questions": [
+      {
+        "id": "same",
+        "kind": "noul",
+        "uses": [
+          "listing",
+          "candidate"
+        ],
+        "instructions": "Compare brand, model, capacity, finish and pack count. Normalize equivalent units. Missing details do not prove identity.",
+        "positive": "Both listings describe the same sellable variant."
+      },
+      {
+        "id": "conflict",
+        "kind": "noul",
+        "uses": [
+          "listing",
+          "candidate"
+        ],
+        "instructions": "Check for explicit incompatible model, capacity, finish or pack count. Distinguish missing information from disagreement.",
+        "positive": "At least one stated variant attribute conflicts."
+      }
+    ]
+  },
+  "answers": {
+    "same": {
+      "noul": 0.97
+    },
+    "conflict": {
+      "noul": 0.03
+    }
+  }
+}
